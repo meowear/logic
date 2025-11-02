@@ -1,0 +1,26 @@
+var searchData=
+[
+  ['table_20generation_20evaluation_0',['Task 5: Truth Table Generation &amp;amp; Evaluation',['../task5_page.html',1,'']]],
+  ['task_201_3a_20expression_20conversion_20infix_20prefix_20cnf_20file_20reading_1',['Task 1: Expression Conversion (Infix, Prefix, CNF File Reading)',['../task1_page.html',1,'']]],
+  ['task_202_3a_20parse_20tree_20construction_2',['Task 2: Parse Tree Construction',['../task2_page.html',1,'']]],
+  ['task_203_3a_20infix_20reconstruction_20inorder_20traversal_3',['Task 3: Infix Reconstruction (Inorder Traversal)',['../task3_page.html',1,'']]],
+  ['task_204_3a_20compute_20tree_20height_4',['Task 4: Compute Tree Height',['../task4_page.html',1,'']]],
+  ['task_205_3a_20truth_20table_20generation_20evaluation_5',['Task 5: Truth Table Generation &amp;amp; Evaluation',['../task5_page.html',1,'']]],
+  ['task_206_3a_20convert_20to_20cnf_20implication_20elimination_20nnf_20distribution_6',['Task 6: Convert to CNF (Implication Elimination, NNF, Distribution)',['../task6_page.html',1,'']]],
+  ['task_207_3a_20check_20cnf_20validity_7',['Task 7: Check CNF Validity',['../task7_page.html',1,'']]],
+  ['task_20focuses_20on_20preparing_20the_20input_20formula_20for_20tree_20construction_8',['task focuses on preparing the input formula for tree construction.',['../task1_page.html#This',1,'']]],
+  ['task1_2ecpp_9',['task1.cpp',['../task1_8cpp.html',1,'']]],
+  ['task2_2ecpp_10',['task2.cpp',['../task2_8cpp.html',1,'']]],
+  ['task3_2ecpp_11',['task3.cpp',['../task3_8cpp.html',1,'']]],
+  ['task4_2ecpp_12',['task4.cpp',['../task4_8cpp.html',1,'']]],
+  ['task5_2ecpp_13',['task5.cpp',['../task5_8cpp.html',1,'']]],
+  ['task6_2ecpp_14',['task6.cpp',['../task6_8cpp.html',1,'']]],
+  ['task7_2ecpp_15',['task7.cpp',['../task7_8cpp.html',1,'']]],
+  ['the_20input_20formula_20for_20tree_20construction_16',['task focuses on preparing the input formula for tree construction.',['../task1_page.html#This',1,'']]],
+  ['to_20cnf_20implication_20elimination_20nnf_20distribution_17',['Task 6: Convert to CNF (Implication Elimination, NNF, Distribution)',['../task6_page.html',1,'']]],
+  ['traversal_18',['Task 3: Infix Reconstruction (Inorder Traversal)',['../task3_page.html',1,'']]],
+  ['tree_20construction_19',['Task 2: Parse Tree Construction',['../task2_page.html',1,'']]],
+  ['tree_20construction_20',['task focuses on preparing the input formula for tree construction.',['../task1_page.html#This',1,'']]],
+  ['tree_20height_21',['Task 4: Compute Tree Height',['../task4_page.html',1,'']]],
+  ['truth_20table_20generation_20evaluation_22',['Task 5: Truth Table Generation &amp;amp; Evaluation',['../task5_page.html',1,'']]]
+];

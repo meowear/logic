@@ -1,0 +1,4 @@
+var searchData=
+[
+  ['distribution_0',['Task 6: Convert to CNF (Implication Elimination, NNF, Distribution)',['../task6_page.html',1,'']]]
+];
